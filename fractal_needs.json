@@ -3,6 +3,15 @@
   "download": "",
   "versions": [
     {
+      "version": "1.0.1",
+      "date": "2026-12-06",
+      "added": [
+        "Check version on start and print a message if a newer version is available."
+      ],
+      "changed": [],
+      "removed": []
+    },
+    {
       "version": "1.0.0",
       "date": "2026-12-06",
       "added": [
