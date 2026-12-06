@@ -1,0 +1,15 @@
+{
+  "version": "1.0.0",
+  "download": "",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "date": "2026-12-06",
+      "added": [
+        "First release."
+      ],
+      "changed": [],
+      "removed": []
+    }
+  ]
+}
